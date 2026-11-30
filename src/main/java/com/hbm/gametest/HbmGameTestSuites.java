@@ -56,8 +56,11 @@ public final class HbmGameTestSuites {
             list.add(Gh241GameTests.TESTS);
             list.add(Gh242GameTests.TESTS);
             list.add(Gh243GameTests.TESTS);
+            list.add(DcDyeGameTests.TESTS);
             list.add(Gh248GameTests.TESTS);
             list.add(Gh253GameTests.TESTS);
+            list.add(Gh255GameTests.TESTS);
+            list.add(Gh256GameTests.TESTS);
             list.add(Gh249To252GameTests.TESTS);
             list.add(Gh225GameTests.TESTS);
             list.add(Gh244GameTests.TESTS);
@@ -114,6 +117,7 @@ public final class HbmGameTestSuites {
             list.add(EnvironmentGameTests.TESTS);
             list.add(ScriptHookGameTests.TESTS);
             list.add(AddonContentGameTests.TESTS);
+            list.add(AddonHookGameTests.TESTS);
             list.add(GenericRecipeTableGameTests.TESTS);
             list.add(ItemProcessingTableGameTests.TESTS);
             list.add(LootTableGameTests.TESTS);
@@ -202,8 +206,11 @@ public final class HbmGameTestSuites {
         Gh241GameTests.init();
         Gh242GameTests.init();
         Gh243GameTests.init();
+        DcDyeGameTests.init();
         Gh248GameTests.init();
         Gh253GameTests.init();
+        Gh255GameTests.init();
+        Gh256GameTests.init();
         Gh249To252GameTests.init();
         Gh225GameTests.init();
         Gh244GameTests.init();
@@ -259,6 +266,7 @@ public final class HbmGameTestSuites {
         EnvironmentGameTests.init();
         ScriptHookGameTests.init();
         AddonContentGameTests.init();
+        AddonHookGameTests.init();
         GenericRecipeTableGameTests.init();
         ItemProcessingTableGameTests.init();
         LootTableGameTests.init();
