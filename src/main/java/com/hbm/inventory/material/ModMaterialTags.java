@@ -99,8 +99,8 @@ public final class ModMaterialTags {
                 "hbm:powder_ash_soot", "hbm:powder_coal", "hbm:oil_tar_crack", "hbm:oil_tar_crude",
                 "minecraft:black_dye");
         tag("dyes/blue", "hbm:chemical_dye_blue", "hbm:crayon_blue", "hbm:powder_lapis", "minecraft:blue_dye");
-        tag("dyes/brown", "hbm:chemical_dye_brown", "hbm:crayon_brown", "hbm:powder_ash_fly", "hbm:powder_lignite",
-                "minecraft:brown_dye");
+        tag("dyes/brown", "hbm:chemical_dye_brown", "hbm:crayon_brown", "hbm:oil_tar_wood", "hbm:powder_ash_fly",
+                "hbm:powder_lignite", "minecraft:brown_dye");
         tag("dyes/cyan", "hbm:chemical_dye_cyan", "hbm:crayon_cyan", "hbm:oil_tar_wax", "minecraft:cyan_dye");
         tag("dyes/gray", "hbm:chemical_dye_gray", "hbm:crayon_gray", "hbm:oil_tar_coal", "hbm:powder_ash_misc",
                 "minecraft:gray_dye");
@@ -128,6 +128,8 @@ public final class ModMaterialTags {
                 "minecraft:gray_stained_glass", "minecraft:light_gray_stained_glass", "minecraft:cyan_stained_glass",
                 "minecraft:purple_stained_glass", "minecraft:blue_stained_glass", "minecraft:brown_stained_glass",
                 "minecraft:green_stained_glass", "minecraft:red_stained_glass", "minecraft:black_stained_glass");
+        // 1.7 KEY_CLEARGLASS "blockGlassColorless", for the same reason
+        tag("glass_blocks/colorless", "minecraft:glass");
         tag("glass_panes", "minecraft:glass_pane", "minecraft:white_stained_glass_pane",
                 "minecraft:orange_stained_glass_pane", "minecraft:magenta_stained_glass_pane",
                 "minecraft:light_blue_stained_glass_pane", "minecraft:yellow_stained_glass_pane",

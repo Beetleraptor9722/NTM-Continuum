@@ -7,7 +7,7 @@
 
    ```bash
    git clone https://github.com/Warfactory-Official/Golem-Core.git
-   git clone https://github.com/Warfactory-Official/NTM-Continuum.git
+   git clone https://github.com/Beetleraptor9722/NTM-Continuum.git
    ```
 
 2. **Java.** Any JDK 17 or newer runs Gradle. The JDKs each Minecraft version needs (25 for 26.1, 21 for 1.21.1, 17 for

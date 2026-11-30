@@ -273,7 +273,7 @@ dependencies {
         "compileOnly"("mezz.jei:jei-$jei-common-api:$jeiVer")
         "compileOnly"("mezz.jei:jei-$jei-fabric-api:$jeiVer")
         // JEI's transitive Fabric Loader is excluded: Loom sets Mixin up from the node's declared loader, and a second
-        // loader on the dev classpath fails at launch (`IAdviceProvider` not found). The node's loader (0.19.5) already
+        // loader on the dev classpath fails at launch (`IAdviceProvider` not found). The node's loader (0.20.1) already
         // meets JEI 29.43's 0.19.4 floor.
         if (propOrNull("jei.run") != "false") {
             devRuntime("mezz.jei:jei-$jei-fabric:$jeiVer") { exclude(group = "net.fabricmc", module = "fabric-loader") }
@@ -481,6 +481,7 @@ tasks.processResources {
         "mod_credits" to prop("mod.credits"),
         "mod_description" to prop("mod.description").replace("\n", "\\n"),
         "minecraft_range" to prop("deps.minecraft_range"),
+        "golemcore_version" to prop("deps.golemcore"),
         "fabric_loader" to prop("deps.fabric_loader"),
         "java_version" to javaVersion.toString(),
         "mixin_compatibility" to if (javaVersion <= 17) "JAVA_17" else "JAVA_21",
